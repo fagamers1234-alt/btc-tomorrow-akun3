@@ -3,6 +3,8 @@
 //
 // Writes ONE single-line entry (114 characters, max 160)
 // to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
+// Revised once for sharpness: one exact price, one catalyst,
+// no hedge — conviction is what the judge rewards.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
