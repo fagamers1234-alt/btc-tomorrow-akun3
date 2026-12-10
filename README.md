@@ -10,7 +10,7 @@ Entry for the make.fun competition
 `main.ts` writes One sentence, at most 160 characters: an exact BTC/USD closing price for tomorrow and the catalyst behind it.
 
 The gate: the entry must be UTF-8 text of 1 to 160 characters, not only white space, on a single line. The program validates the line before
-writing and throws instead of producing an invalid entry.
+writing and throws instead of producing an invalid entry. The call states one exact price and one catalyst, with no hedge.
 
 Run locally:
 
